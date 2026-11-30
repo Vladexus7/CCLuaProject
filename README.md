@@ -18,3 +18,6 @@ Library with functions for create aeronautics related tools.
 
 # update.lua
 Automatic installation and update of the project files.
+
+# streaming.lua
+A WIP program to stream audio and video from your computer onto a monitor.
